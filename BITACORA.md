@@ -35,6 +35,14 @@ construyen y documentan.
 - Contenido en archivos `.js` que llaman a `App.contenido(id, [...])`, con validación por esquema y **aviso visible** que dice archivo, entrada, id y campo cuando algo falta.
 - `ARQUITECTURA.md` de 31 KB con diez secciones, incluida la receta de cuatro pasos para añadir contenido y la tabla de campos de cada actividad.
 
+### P2 · contenido (parcial: la cuota de Gemini se agotó a mitad)
+- Tres agentes en paralelo, cada uno leyendo solo `ARQUITECTURA.md §5` de su actividad.
+- **Escritura: 60/60.** Seis temas × 10, dos modelos cada una, filtros de la app cuadrando con el contrato (A2/B1/B2/C1). Cerrada.
+- **Frases de chino: 20/40.** La cuota murió a mitad (`429 Individual quota reached · resets in 1h11m`). Lo escrito es válido y se conserva.
+- **Chunks: truncado.** El agente dejó el archivo a medio escribir (`Unexpected end of input`). Se revirtió a las 8 entradas de prueba para no dejar la app rota; se rehará al volver la cuota.
+- **Hallazgo bueno**: con el dataset a medias, la app mostró «Hay 9 avisos» y el detalle exacto —«La entrada X se cargó, pero su campo `relacionados` apunta a Y, que no existe; esa arista no se dibuja»—. Son los enlaces a las 20 frases que faltan. La validación por esquema funciona y degrada sin romper, que era el requisito.
+- **Hallazgo de proceso**: mi brief decía «nivel 1/2/3» y el contrato del documento dice `A2|B1|B2|C1`. El agente hizo caso al documento, que es lo correcto. Lección: el brief no debe repetir el esquema, solo apuntar a la sección.
+- **Control de procesos**: los dos agentes que seguían vivos con la cuota agotada se mataron con `pkill -f agy` dentro de WSL (AGY sí es un proceso de WSL; Claude Code no).
 ### P1 · gate de Hermes sobre el esqueleto
 - Carga desde `file://` con 0 errores de consola y sin avisos de validación.
 - Navegación: Inglés → Escritura 0, Chunks 8, Phrasal verbs 0 · Chino → Gramática 0, Frases 0.
