@@ -16,6 +16,13 @@ construyen y documentan.
 
 ## Registro
 
+### P2b · reintento con los aprendizajes aplicados (14:13)
+- **Baseline medido ANTES de gastar**: Gemini semanal **100 %**, ventana de 5 h **42 %** (ese es ahora el límite real, no la semana). Claude/GPT de AGY: 100 % tras el reinicio.
+- **Modelo cambiado**: los tres agentes van con `gemini-4-hydrogen-high`, no con `carbon-high`. El contenido es volumen con esquema cerrado y validación detrás; pagar frontera por eso fue el error que se comió el 61 % anterior.
+- **Un archivo de salida distinto por corrida** (`v3b-out-*.json`), para no repetir el accidente del `out.json` compartido.
+- **Regla nueva en los encargos**: «si te acercas a un límite de salida, cierra la lista válida con lo que tengas y dime el número». Un archivo truncado cuesta más que uno corto.
+- En curso: chunks (60), frases de chino (20 que faltan), phrasal verbs (120).
+
 ### P0 · Hermes
 - Brief de producto sin arquitectura: cinco actividades, la ficha de cinco bloques, catálogo (60/60/120/36/40), restricciones de uso real (file://, sin red, Honor 600, 390 px, 44 px, 4,5:1, reduce, ~1,5 MB), separabilidad de vistas y de contenido.
 - Auditoría del brief: cero apariciones de `build`, `fuentes`, `datos/`, `marcador`, `data-vista`, `localStorage`, `getBoundingClientRect`, `three.js`.
