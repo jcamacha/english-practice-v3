@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="es-MX">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<title>Práctica de idiomas</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+<header class="cromo">
+  <p class="marca"><span class="marca-nombre">Práctica</span> <span class="mono marca-sub">inglés · chino</span></p>
+  <div class="idiomas" id="idiomas" role="group" aria-label="Idioma de estudio"></div>
+</header>
+<nav class="nav" id="nav" aria-label="Actividades"></nav>
+<div id="avisos"></div>
+<main id="principal" class="principal" tabindex="-1"></main>
+<aside id="ficha" class="ficha" aria-labelledby="ficha-titulo" hidden></aside>
+<noscript><p class="vacio">Esta app necesita JavaScript activado para funcionar.</p></noscript>
+
+<!-- 1 · Núcleo (no reordenar) -->
+<script src="js/nucleo/dom.js"></script>
+<script src="js/nucleo/validar.js"></script>
+<script src="js/nucleo/app.js"></script>
+
+<!-- 2 · Piezas compartidas (recuadro antes que ficha; ficha antes que vistas) -->
+<script src="js/ui/recuadro.js"></script>
+<script src="js/ui/ficha.js"></script>
+<script src="js/ui/nube3d.js"></script>
+<script src="js/vistas/nube.js"></script>
+
+<!-- 3 · Actividades: una línea por actividad. Para añadir una, ver ARQUITECTURA.md §4 -->
+<script src="js/actividades/escritura.js"></script>
+<script src="js/actividades/chunks.js"></script>
+<script src="js/actividades/phrasal.js"></script>
+<script src="js/actividades/gramatica-zh.js"></script>
+<script src="js/actividades/frases-zh.js"></script>
+
+<!-- 4 · Contenido: una línea por archivo de contenido. Ver ARQUITECTURA.md §5 -->
+<script src="contenido/escritura.js"></script>
+<script src="contenido/chunks.js"></script>
+<script src="contenido/phrasal.js"></script>
+<script src="contenido/gramatica-zh.js"></script>
+<script src="contenido/frases-zh.js"></script>
+</body>
+</html>

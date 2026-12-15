@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="es-MX">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#0f1012">
+<title>Práctica de idiomas</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="styles/app.css">
+</head>
+<body>
+<button type="button" class="skip" id="skip">Saltar al contenido</button>
+
+<header class="top">
+  <p class="brand">Práctica de idiomas</p>
+  <div class="lang-switch" id="lang-switch" role="group" aria-label="Idioma de estudio"></div>
+</header>
+<nav class="acts" id="nav" aria-label="Actividades"></nav>
+<div class="notices" id="notices" aria-live="polite"></div>
+
+<main class="view" id="view" tabindex="-1">
+  <noscript><p class="notice notice-error">Esta app necesita JavaScript activado para funcionar.</p></noscript>
+</main>
+
+<aside class="ficha" id="ficha" hidden></aside>
+
+<footer class="footer">
+  <a href="#/contenido">Estado del contenido</a>
+</footer>
+
+<!-- Núcleo: orden fijo. No se toca para añadir actividades ni contenido. -->
+<script src="core/app.js"></script>
+<script src="core/store.js"></script>
+<script src="core/dom.js"></script>
+<script src="core/schema.js"></script>
+<script src="core/content.js"></script>
+<!-- Piezas compartidas de interfaz -->
+<script src="ui/kit.js"></script>
+<script src="ui/prompt.js"></script>
+<script src="ui/writebox.js"></script>
+<script src="ui/ficha.js"></script>
+<script src="ui/cloud.js"></script>
+<script src="ui/cloud-view.js"></script>
+<!-- Vistas del sistema -->
+<script src="views/contenido.js"></script>
+<!-- Lista de actividades y archivos de contenido: el único archivo que se edita al crecer -->
+<script src="manifest.js"></script>
+<script src="core/loader.js"></script>
+</body>
+</html>
