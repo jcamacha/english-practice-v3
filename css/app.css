@@ -152,7 +152,9 @@ a { color: var(--texto); }
 /* ---------- ficha lateral ---------- */
 
 .ficha {
-  position: fixed; top: 0; right: 0; bottom: 0; z-index: 50;
+  position: fixed; top: 0; right: 0; bottom: 0; z-index: 4000;
+  /* Por encima de los nodos: al pasar el cursor o recibir foco se elevan a
+     3000 y, sin esto, la nube se pintaba encima de la ficha y tapaba el texto. */
   width: min(460px, 100%); overflow-y: auto; overscroll-behavior: contain;
   background: var(--panel); border-left: 1px solid var(--linea);
   padding: 0 18px 32px;
